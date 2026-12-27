@@ -14,7 +14,6 @@ Open Iraqi Arabic datasets, AI search prompt benchmarks, and reproducible techni
 
 - **الموقع الرسمي / Official Website:** [https://firstname.digital/](https://firstname.digital/)
 - **النسخة الإنجليزية / English Overview:** [https://firstname.digital/en.html](https://firstname.digital/en.html)
-- **تدقيق GEO الحي في العراق (١٩ سؤالاً) / Live 19-Query Iraq Google & ChatGPT Audit:** [https://firstname.digital/audit-iraq.html](https://firstname.digital/audit-iraq.html)
 - **دليل تحسين الظهور في ChatGPT بالعراق / ChatGPT Visibility Guide (Iraq):** [https://firstname.digital/chatgpt-iraq.html](https://firstname.digital/chatgpt-iraq.html)
 - **كيف تختار وكالة SEO وGEO في بغداد والعراق / Choosing an SEO & GEO Agency Guide:** [https://firstname.digital/choose-agency.html](https://firstname.digital/choose-agency.html)
 - **دراسة الصفحات التسع / 9-Page GEO Structured-Data Study:** [https://firstname.digital/study.html](https://firstname.digital/study.html)
@@ -32,7 +31,7 @@ Open Iraqi Arabic datasets, AI search prompt benchmarks, and reproducible techni
 | [`datasets/geo-study.csv`](datasets/geo-study.csv) | 9 | 11 | فحص الردّ الأوّل (بدون JavaScript) لـ ٩ صفحات علنية لوكالات ومنصّات GEO (تاريخ الفحص: `2026-12-14`) | [study.html](https://firstname.digital/study.html) |
 | [`datasets/iraq-questions.csv`](datasets/iraq-questions.csv) | 12 | 13 | عيّنة ١٢ سؤالاً باللهجة العراقية عبر ٤ قطاعات و٣ أنماط نية بحث لاختبار الظهور في محركات الإجابة | [prompts.html](https://firstname.digital/prompts.html) |
 | [`datasets/agency-prompts.csv`](datasets/agency-prompts.csv) | 12 | 16 | عيّنة ١٢ سؤالاً قياسياً (١١ بالعربية + ١ بالإنجليزية) لتتبّع ظهور وكالات وخدمات GEO/AEO في السوق العراقي | [tracker.html](https://firstname.digital/tracker.html) |
-| [`datasets/iraq-geo-audit-2026.csv`](datasets/iraq-geo-audit-2026.csv) | 19 | 9 | تدقيق ميداني حي لـ ١٩ سؤالاً من العراق (١٠ في Google Search و٩ في ChatGPT مع البحث بالويب، بتاريخ `2026-12-20`) يوثّق الفهرسة والترشيح ومصادر الاستشهاد والتحفّظات | [audit-iraq.html](https://firstname.digital/audit-iraq.html) |
+| [`datasets/iraq-geo-audit-2026.csv`](datasets/iraq-geo-audit-2026.csv) | 19 | 9 | تدقيق ميداني حي لـ ١٩ سؤالاً من العراق (١٠ في Google Search و٩ في ChatGPT مع البحث بالويب، بتاريخ `2026-12-20`) يوثّق الفهرسة والترشيح ومصادر الاستشهاد والتحفّظات | [chatgpt-iraq.html](https://firstname.digital/chatgpt-iraq.html) |
 
 ---
 
@@ -91,7 +90,7 @@ Open Iraqi Arabic datasets, AI search prompt benchmarks, and reproducible techni
 ### د) تدقيق الظهور الحي في Google وChatGPT بالعراق (`datasets/iraq-geo-audit-2026.csv`)
 ### D) Live 19-Query Iraq Google & ChatGPT Visibility Audit (`datasets/iraq-geo-audit-2026.csv`)
 
-- **التقرير الكامل / Full Audit Write-up:** [https://firstname.digital/audit-iraq.html](https://firstname.digital/audit-iraq.html)
+- **الدليل المحدّث على الموقع / Current Site Guide:** [https://firstname.digital/chatgpt-iraq.html](https://firstname.digital/chatgpt-iraq.html)
 - **تاريخ الفحص / Audit Date:** `2026-12-20`
 - **العينة والمنهجية / Sample & Setup:** ١٩ سؤالاً حياً أُجريت من العراق بدون تخصيص شخصي:
   - **Google Search (١٠ استعلامات):** فحص فهرسة الدومين الرسمي والدومين القديم، استعلامات بالاسم بالعربية والإنجليزية، فحص التقييمات، و٥ استعلامات اكتشاف تجارية بدون ذكر الاسم (٤ بالعربية + ١ بالإنجليزية).
@@ -131,7 +130,7 @@ Open Iraqi Arabic datasets, AI search prompt benchmarks, and reproducible techni
 
 ```text
 First Name Digital (فيرست نيم ديجتال). (2026). Iraq GEO & AEO Open Datasets (geo-study.csv, iraq-questions.csv, agency-prompts.csv, iraq-geo-audit-2026.csv).
-https://github.com/tahaqais98-cloud/iraq-geo-datasets · https://firstname.digital/audit-iraq.html
+https://github.com/tahaqais98-cloud/iraq-geo-datasets · https://firstname.digital/chatgpt-iraq.html
 ```
 
 ---
